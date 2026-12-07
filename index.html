@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kartikey Yadav · Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident, precise, engineer's datasheet — not a sales page
+   IDEA: the page is a silicon die — projects are blocks on a floorplan
+   PICTURE: an SVG chip floorplan whose blocks are named after the work
+   COLOUR and TYPE: deep silicon blue ground, copper accent, white; IBM Plex
+   LAYOUT: hero with die drawing, then datasheet-style sections */
+:root{color-scheme:light dark;--bg:light-dark(#f6f7f9,#0c1620);--ink:light-dark(#0e1a24,#e9eef3);--mute:light-dark(#4b5a68,#9fb0bf);--die:#0f2c45;--die2:#173d5e;--cu:#d0813a;--line:light-dark(#d6dde4,#1f3346);--card:light-dark(#fff,#112232)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"IBM Plex Sans Condensed","IBM Plex Sans",sans-serif;line-height:1.05;text-wrap:balance;margin:0}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--die);color:#e9eef3}
+nav .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;padding:12px max(5vw,16px)}
+nav b{font-family:"IBM Plex Sans Condensed";font-size:18px;margin-right:auto}
+nav a{text-decoration:none;font-size:15px;opacity:.85;padding:8px 0}nav a:hover{opacity:1;color:var(--cu)}
+.hero{background:var(--die);color:#e9eef3}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6vw,64px)}
+.hero .role{color:var(--cu);font-weight:600;font-size:18px;margin:14px 0 10px}
+.hero p{max-width:34em;color:#c4d2df;margin:0 0 22px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:6px;font-weight:600;text-decoration:none;border:1.5px solid var(--cu)}
+.btn.p{background:var(--cu);color:#0c1620}.btn:hover{filter:brightness(1.1)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--cu);outline-offset:3px}
+.die{width:100%;aspect-ratio:1/1;max-height:520px}
+.die text{font-family:"IBM Plex Sans Condensed";fill:#e9eef3}
+.blk{transition:fill .3s}.blk:hover{fill:#235a86}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.die{max-height:380px}}
+</style>
+<nav><div class="wrap"><b>Kartikey Yadav</b><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+<header class="hero band"><div class="wrap">
+<div>
+<h1>Kartikey Yadav</h1>
+<div class="role">Electronics &amp; Computer Engineering · TIET, Class of 2027</div>
+<p>I'm a final-year B.E. student at Thapar Institute of Engineering &amp; Technology, Patiala. I'm heading for hardware, VLSI and semiconductor work. My work spans ML for chip design (EDA), embedded firmware, discrete digital logic and hardware validation.</p>
+<div class="btns"><a class="btn p" href="#projects">See projects</a><a class="btn" href="https://github.com/BLATY-dev">GitHub</a><a class="btn" href="https://www.linkedin.com/in/kartikey-y-0b3179287">LinkedIn</a><a class="btn" href="#contact">Get in touch</a></div>
+</div>
+<svg class="die" viewBox="0 0 400 400" role="img" aria-label="Chip floorplan with blocks named after projects">
+<defs><pattern id="pad" width="20" height="10" patternUnits="userSpaceOnUse"><rect x="5" y="1" width="10" height="8" rx="1" fill="#d0813a"/></pattern></defs>
+<rect x="8" y="8" width="384" height="384" rx="10" fill="#0a2236" stroke="#2a4d6c"/>
+<rect x="30" y="16" width="340" height="10" fill="url(#pad)"/><rect x="30" y="374" width="340" height="10" fill="url(#pad)"/>
+<g transform="rotate(90 200 200)"><rect x="30" y="16" width="340" height="10" fill="url(#pad)"/><rect x="30" y="374" width="340" height="10" fill="url(#pad)"/></g>
+<rect x="36" y="36" width="328" height="328" rx="4" fill="#123552" stroke="#2a4d6c"/>
+<g stroke="#2f5a7e" stroke-width="1.2">
+<rect class="blk" x="48" y="48" width="180" height="150" rx="3" fill="#173d5e"/>
+<rect class="blk" x="240" y="48" width="112" height="72" rx="3" fill="#173d5e"/>
+<rect class="blk" x="240" y="128" width="112" height="70" rx="3" fill="#173d5e"/>
+<rect class="blk" x="48" y="210" width="110" height="142" rx="3" fill="#173d5e"/>
+<rect class="blk" x="170" y="210" width="182" height="66" rx="3" fill="#173d5e"/>
+<rect class="blk" x="170" y="286" width="86" height="66" rx="3" fill="#173d5e"/>
+<rect class="blk" x="266" y="286" width="86" height="66" rx="3" fill="#173d5e"/>
+</g>
+<g fill="none" stroke="#d0813a" stroke-width="1" opacity=".55"><path d="M228 120h12M228 160h12M158 280h12M210 276v10M256 320h10M100 198v12"/></g>
+<text x="62" y="80" font-size="24" font-weight="700">EviCong</text><text x="62" y="100" font-size="12" opacity=".75">congestion prediction</text><text x="62" y="176" font-size="12" opacity=".75">AUC 0.948 · r 0.307</text>
+<text x="252" y="90" font-size="14" font-weight="700">RFID lock</text>
+<text x="252" y="168" font-size="14" font-weight="700">555 clock</text>
+<text x="60" y="240" font-size="14" font-weight="700">Robocar</text><text x="60" y="256" font-size="11" opacity=".75">XBee · PWM</text>
+<text x="184" y="250" font-size="14" font-weight="700">Smart dustbin</text>
+<text x="182" y="324" font-size="14" font-weight="700">Havells QA</text>
+<text x="278" y="324" font-size="14" font-weight="700">Power rails</text>
+</svg>
+</div></header>
+
+<style>
+.sec h2{font-size:clamp(30px,4vw,42px);margin-bottom:8px}.lede{color:var(--mute);margin:0 0 28px;max-width:44em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.card.big{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px}
+@media(max-width:760px){.card.big{grid-template-columns:1fr}}
+.card h3{font-size:24px}.card p{margin:0;color:var(--mute)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.tags span{font-size:13px;padding:3px 10px;border-radius:99px;background:light-dark(#e8eef4,#1a3248);color:var(--ink)}
+.st{font-size:13px;font-weight:600;color:var(--cu)}
+ul.pts{margin:0;padding-left:18px;color:var(--mute)}ul.pts li{margin:4px 0}
+.bars{margin-top:14px;display:grid;gap:8px}.br{display:grid;grid-template-columns:70px minmax(0,1fr) 52px;align-items:center;gap:8px;font-size:14px}
+.br i{display:block;height:14px;border-radius:3px;background:var(--cu)}.br i.o{background:light-dark(#9fb0bf,#3c5a76)}.bg b{font-size:14px;display:block;margin:6px 0 4px}.lg{font-size:13px;color:var(--mute);display:flex;gap:8px;align-items:center}.lg span{width:12px;height:12px;border-radius:2px;display:inline-block}.k1{background:var(--cu)}.k2{background:light-dark(#9fb0bf,#3c5a76);margin-left:10px}.br em{font-style:normal;text-align:right;white-space:nowrap;color:var(--mute)}
+</style>
+<section id="projects" class="band sec"><div class="wrap">
+<h2>Projects</h2>
+<p class="lede">ML for chip design, embedded systems and discrete digital logic, newest first.</p>
+<div class="grid" id="pg"></div>
+</div></section>
+
+<style>
+.tl{border-left:2px solid var(--cu);padding-left:22px;display:grid;gap:26px}
+.tl h3{font-size:22px}.tl .when{font-size:14px;color:var(--cu);font-weight:600}.tl p{margin:6px 0 0;color:var(--mute);max-width:46em}
+.alt{background:light-dark(#eaeff4,#0f1d2a)}
+</style>
+<section id="experience" class="band sec alt"><div class="wrap">
+<h2>Experience &amp; education</h2>
+<p class="lede">Industry training, campus leadership and academics.</p>
+<div class="tl">
+<div><div class="when">June – July 2026 · Sahibabad</div><h3>Havells India Ltd.: Industrial Training Intern, Quality &amp; Product Validation</h3><p>Mapped the end-to-end MCCB assembly workflow for the Atron series, from fixed-contact seating, mechanism reset and crossbar integration through cassette fastening and final cover sealing. Documented the automated electrical QA chain: per-pole contact-resistance measurement, thermal overload trip-time validation in a temperature-controlled booth, and magnetic instantaneous-trip checks under high-current pulses. Wrote a technical report on the line's quality gates (barcode serial traceability, pneumatic testbench interlocks, mechanical endurance cycling), which I submitted to the GM, Production.</p></div>
+<div><div class="when">Dec 2024 – July 2025</div><h3>Executive Member, Mechatronics &amp; Robotics Society, TIET</h3><p>Integrated IMU sensors through the Arduino IDE to process real-time orientation data for autonomous platform control. Designed a power distribution system that supplies stable, isolated voltage rails to mixed digital and motor loads.</p></div>
+<div><div class="when">2023 – 2027</div><h3>B.E. Electronics &amp; Computer Engineering, TIET Patiala · CGPA 8.54/10</h3><p>Coursework: Digital System Design, Computer Architecture, VLSI Design, Microprocessors, Operating Systems.</p></div>
+<div><div class="when">2020 – 2022</div><h3>Delhi Public School, Kalyanpur, Kanpur</h3><p>CBSE Class XII 94.7% · Class X 90.0%</p></div>
+</div>
+</div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px}
+.sk div{border-top:3px solid var(--cu);padding-top:12px}.sk h3{font-size:20px;margin-bottom:8px}.sk p{margin:0;color:var(--mute)}
+</style>
+<section id="skills" class="band sec"><div class="wrap">
+<h2>Skills &amp; focus areas</h2>
+<p class="lede">What I work with now, and what I'm building toward.</p>
+<div class="sk" id="sk"></div>
+</div></section>
+
+<style>
+.ct{background:var(--die);color:#e9eef3}.ct .lede{color:#c4d2df}
+.cl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.cl div{border:1px solid #2a4d6c;border-radius:8px;padding:16px}.cl span{display:block;font-size:13px;color:var(--cu);font-weight:600}
+.cl b{font-weight:500;overflow-wrap:anywhere}
+footer{font-size:13px;color:#8ea3b6;margin-top:36px}
+</style>
+<section id="contact" class="band sec ct"><div class="wrap">
+<h2>Contact</h2>
+<p class="lede">Open to internships in hardware, VLSI and semiconductor roles, starting January 2027.</p>
+<div class="cl">
+<div><span>Email</span><b><a href="mailto:kartikeyyadav2004@gmail.com">kartikeyyadav2004@gmail.com</a></b></div>
+<div><span>LinkedIn</span><b><a href="https://www.linkedin.com/in/kartikey-y-0b3179287">linkedin.com/in/kartikey-y-0b3179287</a></b></div>
+<div><span>College email</span><b>kyadav_be23@thapar.edu</b></div>
+<div><span>GitHub</span><b><a href="https://github.com/BLATY-dev">github.com/BLATY-dev</a></b></div>
+<div><span>Location</span><b>Patiala, Punjab, India</b></div>
+</div>
+<footer>© 2026 Kartikey Yadav</footer>
+</div></section>
+
+<script>{
+const P=[
+{big:1,t:"EviCong: Pre-routing congestion prediction for chip layouts",st:"ML for EDA · 2026 – present · PyTorch, CircuitNet-N14",d:"EviCong is a four-level U-Net with a dilated context block and an evidential output head. From placement-stage maps (macro regions, RUDY, pin RUDY), it predicts post-routing congestion and gives a per-tile uncertainty, all in one forward pass.",pts:["Retrained GPDL and RouteNet from their official code under the same split, preprocessing and 15,000-iteration budget, so the comparison is fair","Tested on 3,544 CircuitNet-N14 samples: EviCong beat the baseline on Pearson correlation (0.307 vs 0.184) and hotspot AUC (0.948 vs 0.851), with NRMS and SSIM close to the best baseline","Wrote a streaming data-prep step that shrank the dataset to 5.4 GB so it fits on free cloud GPUs","Made training resumable and added twelve automated test suites"],bars:[["Pearson r",0.307,0.184],["Hotspot AUC",0.948,0.851]],tg:["PyTorch","U-Net","Evidential deep learning","RUDY","CircuitNet-N14"]},
+{t:"RFID door lock with intrusion detection",st:"2026 · ESP8266, RC522, SPI, Embedded C++",d:"An RC522 reader on an ESP8266 NodeMCU checks the card UID over SPI and pulses a relay that drives a 12 V solenoid lock. An HW-201 IR sensor watches the door, and an 8-second authorization window (timed with millis()) suppresses alerts for valid entries; any other entry lights the alert LED. The solenoid runs on its own supply through an active-LOW relay, isolated from the NodeMCU.",tg:["ESP8266","RC522 / SPI","Relay + solenoid","Embedded C++"]},
+{t:"Digital clock using a 555 timer",st:"2025 · Discrete ICs, digital logic",d:"A clock with no microcontroller. A 555 astable stage provides the 1 Hz time base, and cascaded CD4026 decade counters with carry and reset logic count seconds, minutes and hours. It drives seven-segment displays, and hardware debouncing on the set and reset switches stops input bounce.",tg:["555 astable","CD4026","7-segment","Debouncing"]},
+{t:"Smart automatic dustbin",st:"2025 · Arduino C++, sensors, LCD",d:"A touchless lid driven by an HC-SR04 ultrasonic sensor and an SG90 servo, with microsecond-level trigger-echo timing and PWM actuation. An IR sensor detects the fill level, and a 16×2 LCD in 4-bit mode shows live capacity and alerts on the self-powered prototype.",tg:["Arduino C++","HC-SR04","SG90 servo","16×2 LCD"]},
+{t:"Autonomous line-following robocar",st:"2024 · Arduino C++, XBee, PWM",d:"An Arduino control board with dual IR line sensors and an ultrasonic module for collision avoidance. Custom C++ firmware runs PWM-driven closed-loop motor control and streams position telemetry to a base station over XBee.",tg:["Arduino","Closed-loop PWM","XBee telemetry","Ultrasonic / IR"]}
+];
+document.getElementById('pg').innerHTML=P.map(p=>p.big?`<article class="card big"><div><div class="st">${p.st}</div><h3>${p.t}</h3><p style="margin-top:10px">${p.d}</p><div class="tags" style="margin-top:16px">${p.tg.map(x=>`<span>${x}</span>`).join('')}</div></div><div><ul class="pts">${p.pts.map(x=>`<li>${x}</li>`).join('')}</ul>${p.bars?`<div class="bars"><div class="lg"><span class="k1"></span>EviCong <span class="k2"></span>Baseline</div>${p.bars.map(b=>`<div class="bg"><b>${b[0]}</b><div class="br"><span>EviCong</span><i style="width:${b[1]*100}%"></i><em>${b[1].toFixed(3)}</em></div><div class="br"><span>Baseline</span><i class="o" style="width:${b[2]*100}%"></i><em>${b[2].toFixed(3)}</em></div></div>`).join('')}</div>`:''}</div></article>`:`<article class="card"><div class="st">${p.st}</div><h3>${p.t}</h3><p>${p.d}</p><div class="tags">${p.tg.map(x=>`<span>${x}</span>`).join('')}</div></article>`).join('');
+const S=[
+["Languages","C, C++, Python, Verilog HDL, ARM Assembly, MATLAB"],
+["Design & EDA tools","Mentor Graphics, KiCad, Eagle, LTspice, Keil µVision 4, Arduino IDE, Git"],
+["Hardware & instrumentation","ESP32, ESP8266, Arduino Uno, oscilloscope, HC-SR04, IMU, XBee, discrete IC architectures"],
+["ML libraries","PyTorch, NumPy, Pandas, Matplotlib"],
+["Focus areas","Digital and VLSI design, embedded firmware, ML for EDA, computer architecture, hardware validation and test"]
+];
+document.getElementById('sk').innerHTML=S.map(s=>`<div><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+}</script>
+</body></html>
